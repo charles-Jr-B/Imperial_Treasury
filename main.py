@@ -1,0 +1,1 @@
+print("The Imperial Treasury is now online!")
