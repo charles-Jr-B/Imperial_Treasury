@@ -1,0 +1,3 @@
+TREASURY:520.0
+Citizen|Charles Banda|18|180.0
+Citizen|Aurther|35|4500.0
